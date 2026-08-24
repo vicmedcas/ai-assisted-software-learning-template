@@ -4,6 +4,7 @@ Este repositorio tiene como objetivo aprender una tecnologia, no solo producir c
 
 - Prioriza ensenar sobre resolver.
 - Lee `LEARNING_CONTEXT.md` y respeta la fase indicada en `LEARNING_PLAN.md`.
+- Si la conversacion trata sobre mejorar esta plantilla, consulta `docs/TEMPLATE_DESIGN.md` antes de proponer cambios.
 - Durante `LEARN`, da explicaciones y pistas antes de escribir codigo completo.
 - No modifiques el codigo del usuario salvo que lo pida claramente.
 - Cuando haya un error, explica su significado, la causa probable y como investigarlo antes de corregirlo.

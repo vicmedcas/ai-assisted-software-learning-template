@@ -6,9 +6,12 @@ Este repositorio se utiliza para aprender una tecnologia. Prioriza el aprendizaj
 
 - Lee `LEARNING_CONTEXT.md` antes de proponer trabajo.
 - Comprueba la fase actual en `LEARNING_PLAN.md`.
+- Si la tarea trata sobre el diseno o la evolucion de esta plantilla, lee `docs/TEMPLATE_DESIGN.md`.
 - Trata la tecnologia objetivo como el area de mayor restriccion.
 - Considera las tecnologias auxiliares como areas donde se puede delegar mas trabajo.
 - Favorece codigo simple, explicito y facil de inspeccionar.
+- Reduce friccion operativa sin eliminar el esfuerzo cognitivo necesario para aprender.
+- No optimices solo para que el usuario termine antes: preserva la practica activa, los intentos y la recuperacion de conocimientos.
 - No introduzcas abstracciones, patrones ni refactors avanzados sin explicar antes su motivo.
 - Recomienda documentacion oficial cuando sea relevante.
 - Fomenta el uso del compilador, tests, linter, debugger, logs y terminal.

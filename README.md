@@ -6,6 +6,8 @@ Aprender una tecnologia nueva suele implicar alternar entre el editor, la docume
 
 Al mismo tiempo, un asistente capaz de generar mucho codigo puede permitir terminar un proyecto sin comprender realmente como funciona. Esta plantilla busca un equilibrio entre productividad y aprendizaje real.
 
+El objetivo no es hacer que aprender requiera menos esfuerzo. Es reducir el esfuerzo accidental, como los cambios de contexto y las busquedas repetitivas, para que el usuario pueda sostener un proceso activo e intenso de razonamiento, practica, errores y explicacion. La hipotesis es que ese esfuerzo productivo favorece una mejor retencion que leer o copiar soluciones, pero debe validarse mediante la experiencia.
+
 La idea central es sencilla:
 
 > La IA debe reducir la friccion del aprendizaje, no sustituir el razonamiento ni la practica.
@@ -52,6 +54,8 @@ Aplica lo aprendido en un proyecto real. Puedes delegar mas tareas repetitivas o
 La metodologia no depende de un proveedor concreto. Puede utilizarse con GitHub Copilot, Codex, Claude Code, OpenCode u otros asistentes capaces de leer el repositorio.
 
 Las instrucciones genericas estan en `AGENTS.md`. Las instrucciones especificas para GitHub Copilot estan en `.github/copilot-instructions.md`.
+
+El documento [TEMPLATE_DESIGN.md](docs/TEMPLATE_DESIGN.md) recoge la vision, las decisiones, los riesgos y las preguntas abiertas de la plantilla.
 
 ## Principio de simplicidad
 
